@@ -1,0 +1,122 @@
+
+body {
+  background-color: #F5F2E6; /* beige doux */
+  color: #3F3A36; /* texte gris-brun */
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.block {
+  width: 90%;
+  max-width: 900px;
+  background-color: rgba(255, 255, 255, 0.85);
+  margin: 40px 0;
+  padding: 50px 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.block:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+
+#intro {
+  background-color: rgba(255,255,255,0.9);
+}
+
+#trekking {
+  background-color: rgba(255,255,255,0.85);
+}
+
+#rugby {
+  background-color: rgba(255,255,255,0.87);
+}
+
+#coding {
+  background-color: rgba(255,255,255,0.88);
+}
+
+#contact {
+  background-color: rgba(255,255,255,0.9);
+}
+
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  color: #E8A270;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 1.8rem; }
+
+
+p {
+  font-size: 1.1rem;
+  color: #3F3A36;
+  margin-bottom: 15px;
+}
+
+
+a.main-link {
+  color: #E4405F;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a.main-link:hover {
+  color: #E8A270;
+}
+
+
+.photo-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+
+.social-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.social-wrapper a {
+  color: #C47A50;
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.social-wrapper a:hover {
+  color: #E8A270;
+}
+
+
+i {
+  font-size: 1.3rem;
+}
+
+
+
